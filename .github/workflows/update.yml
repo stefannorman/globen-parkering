@@ -1,0 +1,49 @@
+name: Uppdatera kalender
+
+on:
+  schedule:
+    - cron: '15 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Installera beroenden
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Kör tester
+        run: pytest -q
+
+      - name: Bygg kalendern
+        run: python build.py --verbose
+
+      - name: Committa och pusha om kalendern ändrats
+        run: |
+          if git diff --quiet -- docs/globen.ics && [ -z "$(git ls-files --others --exclude-standard docs/globen.ics)" ]; then
+            echo "Ingen ändring i docs/globen.ics"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/globen.ics
+          git commit -m "Uppdatera kalender $(date -u +%Y-%m-%d)"
+          git push
