@@ -8,24 +8,11 @@ X-WR-CALNAME:Parkering Globen
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Nybro Vikings (Ho
- vet)
-DTSTART:20261202T160000Z
-DTEND:20261202T220000Z
-DTSTAMP:20261201T223922Z
-UID:c53b9b16bacdf6937854@globen-parkering
-DESCRIPTION:AIK Hockey: AIK – Nybro Vikings\nArena: Hovet\nStarttid: 19:
- 00\nhttps://hovetarena.se/en/events/sport/aik-hockey/
-LOCATION:Hovet
-TRANSP:TRANSPARENT
-URL:https://hovetarena.se/en/events/sport/aik-hockey/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Timrå IK
   (Hovet)
 DTSTART:20261205T121500Z
 DTEND:20261205T181500Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:beccdc5b78724f65bc9b@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Timrå IK\nArena: Hovet\nStarttid:
   15:15\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -37,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Sweden–Scotland (3Arena)
 DTSTART:20261205T130000Z
 DTEND:20261205T190000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:171872e050dd229a2ca9@globen-parkering
 DESCRIPTION:Sweden–Scotland\nArena: 3Arena\nStarttid: 16:00\nhttps://3ar
  ena.se/en/events/sport/sweden-scotland/
@@ -50,7 +37,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Almtuna IS (Hovet
  )
 DTSTART:20261206T110000Z
 DTEND:20261206T170000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:83bf4de9a863518df8aa@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Almtuna IS\nArena: Hovet\nStarttid: 14:00
  \nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -62,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Thomas Järvheden (Annexet)
 DTSTART:20261211T160000Z
 DTEND:20261211T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:1760c8ce0260781d644b@globen-parkering
 DESCRIPTION:Thomas Järvheden\nArena: Annexet\nStarttid: 19:00\nhttps://an
  nexet.se/en/events/music-show/thomas-jarvheden/
@@ -75,7 +62,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Södertälje SK (
  Hovet)
 DTSTART:20261212T120000Z
 DTEND:20261212T180000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:d856979535ad49668db3@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Södertälje SK\nArena: Hovet\nStarttid: 1
  5:00\nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -87,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Phoebe Bridgers (Avicii Arena)
 DTSTART:20261212T163000Z
 DTEND:20261212T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:53baeb2a4ff382d70a87@globen-parkering
 DESCRIPTION:Phoebe Bridgers\nArena: Avicii Arena\nStarttid: 19:30\nhttps:/
  /aviciiarena.se/en/events/music-show/phoebe-bridgers/
@@ -100,7 +87,7 @@ SUMMARY:🟡 Lite trångt att parkera – Kulturama Christmas Show 2026 (A
  nnexet)
 DTSTART:20261217T150000Z
 DTEND:20261217T231500Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:a3118e213112530a925c@globen-parkering
 DESCRIPTION:Kulturama Christmas Show 2026\nArena: Annexet\nStarttider: 18:
  00\, 20:15\nhttps://annexet.se/en/events/music-show/kulturama-christmas-sh
@@ -114,7 +101,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Västerås IK (Ho
  vet)
 DTSTART:20261218T160000Z
 DTEND:20261218T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:44dda3cba49ef1721281@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Västerås IK\nArena: Hovet\nStarttid: 19:
  00\nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -127,7 +114,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Rögle BK
   (Hovet)
 DTSTART:20261219T121500Z
 DTEND:20261219T181500Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:739da0b9626399452c56@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Rögle BK\nArena: Hovet\nStarttid:
   15:15\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -140,7 +127,7 @@ SUMMARY:🔴 Svårt att parkera – AIK Hockey: AIK – Leksands IF (Avici
  i Arena)
 DTSTART:20261227T160000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:8ca41ff3ba8435fa300c@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Leksands IF\nArena: Avicii Arena\nStarttid
   ej publicerad (antar 19:00)\nhttps://hovetarena.se/en/events/sport/aik-ho
@@ -154,7 +141,7 @@ SUMMARY:🔴 Svårt att parkera – Djurgården Hockey: DIF – HV71 (Avic
  ii Arena)
 DTSTART:20261228T160000Z
 DTEND:20261228T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:96aaaa290c5d3b49bc98@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – HV71\nArena: Avicii Arena\nStartti
  d: 19:00\nhttps://aviciiarena.se/en/events/sport/djurgarden-hockey/
@@ -167,7 +154,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Malmö Re
  dhawks (Hovet)
 DTSTART:20270102T121500Z
 DTEND:20270102T181500Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:8b8acdd2b36d243ab6e4@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Malmö Redhawks\nArena: Hovet\nSta
  rttid: 15:15\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -180,7 +167,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Växjö L
  akers (Hovet)
 DTSTART:20270105T160000Z
 DTEND:20270105T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:b0f982000402b1b85b76@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Växjö Lakers\nArena: Hovet\nStar
  ttid: 19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -192,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Disney on Ice (Avicii Arena)
 DTSTART:20270108T120000Z
 DTEND:20270108T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:8b812d5c35da920b7d71@globen-parkering
 DESCRIPTION:Disney on Ice\nArena: Avicii Arena\nStarttider: 15:00\, 18:30
  \nhttps://aviciiarena.se/en/events/music-show/disney-on-ice/
@@ -205,7 +192,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Visby Roma (Hovet
  )
 DTSTART:20270108T160000Z
 DTEND:20270108T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:c313468593af7fb6cfe5@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Visby Roma\nArena: Hovet\nStarttid: 19:00
  \nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -217,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Disney on Ice (Avicii Arena)
 DTSTART:20270109T073000Z
 DTEND:20270109T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:b58fdb9e29b0f123d3a8@globen-parkering
 DESCRIPTION:Disney on Ice\nArena: Avicii Arena\nStarttider: 10:30\, 14:30
  \, 18:30\nhttps://aviciiarena.se/en/events/music-show/disney-on-ice/
@@ -229,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Disney on Ice (Avicii Arena)
 DTSTART:20270110T073000Z
 DTEND:20270110T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:dab9364f2dd3b6437836@globen-parkering
 DESCRIPTION:Disney on Ice\nArena: Avicii Arena\nStarttider: 10:30\, 14:30
  \, 18:30\nhttps://aviciiarena.se/en/events/music-show/disney-on-ice/
@@ -241,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Kalmar HC (Hovet)
 DTSTART:20270113T160000Z
 DTEND:20270113T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e6417a1db50d565b25b5@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Kalmar HC\nArena: Hovet\nStarttid: 19:00\n
  https://hovetarena.se/en/events/sport/aik-hockey/
@@ -254,7 +241,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Linköpin
  g HC (Hovet)
 DTSTART:20270114T160000Z
 DTEND:20270114T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:a1b0029e0c92acd9105f@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Linköping HC\nArena: Hovet\nStart
  tid: 19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -266,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Idrottsgalan 2027 (Avicii Arena)
 DTSTART:20270118T170000Z
 DTEND:20270118T230000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:6d148012f372a7783e15@globen-parkering
 DESCRIPTION:Idrottsgalan 2027\nArena: Avicii Arena\nStarttid: 20:00\nhttps
  ://aviciiarena.se/en/events/other/idrottsgalan-2027/
@@ -279,7 +266,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Örebro H
  ockey (Hovet)
 DTSTART:20270121T160000Z
 DTEND:20270121T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:69cd85c490eadf719330@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Örebro Hockey\nArena: Hovet\nStar
  ttid: 19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -292,7 +279,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Östersund IK (Ho
  vet)
 DTSTART:20270122T160000Z
 DTEND:20270122T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:c95d9c7663160141ca13@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Östersund IK\nArena: Hovet\nStarttid: 19:
  00\nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -304,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – aespa (Avicii Arena)
 DTSTART:20270122T170000Z
 DTEND:20270122T230000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:5443e7c68711838bb836@globen-parkering
 DESCRIPTION:aespa\nArena: Avicii Arena\nStarttid: 20:00\nhttps://aviciiare
  na.se/en/events/music-show/aespa/
@@ -316,7 +303,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – WWE (Avicii Arena)
 DTSTART:20270123T163000Z
 DTEND:20270123T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:47287896da1dfd80b02b@globen-parkering
 DESCRIPTION:WWE\nArena: Avicii Arena\nStarttid: 19:30\nhttps://aviciiarena
  .se/en/events/music-show/wwe/
@@ -328,7 +315,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Stockholm Beach 2027 (Avicii Arena)
 DTSTART:20270128T140000Z
 DTEND:20270128T200000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:a4604a454dc2a1a5c141@globen-parkering
 DESCRIPTION:Stockholm Beach 2027\nArena: Avicii Arena\nStarttid: 17:00\nht
  tps://aviciiarena.se/en/events/sport/stockholm-beach-2027/
@@ -341,7 +328,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Timrå IK
   (Hovet)
 DTSTART:20270128T160000Z
 DTEND:20270128T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:3463f98b7679e276d171@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Timrå IK\nArena: Hovet\nStarttid:
   19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -354,7 +341,7 @@ SUMMARY:🟡 Lite trångt att parkera – Bullet For My Valentine (Annexet
  )
 DTSTART:20270131T163000Z
 DTEND:20270131T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:333685a9288ce379200a@globen-parkering
 DESCRIPTION:Bullet For My Valentine\nArena: Annexet\nStarttid: 19:30\nhttp
  s://annexet.se/en/events/music-show/bullet-for-my-valentine/
@@ -367,7 +354,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Frölunda
   HC (Hovet)
 DTSTART:20270202T160000Z
 DTEND:20270202T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:dd09120c73fb0af6835e@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Frölunda HC\nArena: Hovet\nStartt
  id: 19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -379,7 +366,7 @@ BEGIN:VEVENT
 SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Mora IK (Hovet)
 DTSTART:20270203T160000Z
 DTEND:20270203T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:113a2455ffbc3afcb753@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Mora IK\nArena: Hovet\nStarttid: 19:00\nht
  tps://hovetarena.se/en/events/sport/aik-hockey/
@@ -391,7 +378,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Two Door Cinema Club (Annexet)
 DTSTART:20270204T163000Z
 DTEND:20270204T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:eb332dd83f90e0dbc342@globen-parkering
 DESCRIPTION:Two Door Cinema Club\nArena: Annexet\nStarttid: 19:30\nhttps:/
  /annexet.se/en/events/music-show/two-door-cinema-club/
@@ -403,7 +390,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Star Night (Avicii Arena)
 DTSTART:20270205T160000Z
 DTEND:20270205T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:0e79db4e24f22a6fd11e@globen-parkering
 DESCRIPTION:Star Night\nArena: Avicii Arena\nStarttid: 19:00\nhttps://avic
  iiarena.se/en/events/music-show/star-night/
@@ -416,7 +403,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – IK Oskarshamn (Ho
  vet)
 DTSTART:20270205T160000Z
 DTEND:20270205T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:ca47df87db621b3cfe8b@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – IK Oskarshamn\nArena: Hovet\nStarttid: 19:
  00\nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -429,7 +416,7 @@ SUMMARY:🔴 Svårt att parkera – Djurgården Hockey: DIF – IF Björkl
  öven (Avicii Arena)
 DTSTART:20270206T150000Z
 DTEND:20270206T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:829f192457f3a9ca1e02@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – IF Björklöven\nArena: Avicii Are
  na\nStarttid: 18:00\nhttps://aviciiarena.se/en/events/sport/djurgarden-hoc
@@ -443,7 +430,7 @@ SUMMARY:🔴 Svårt att parkera – Beijer Hockey Games 2027: Czech Republ
  ic – Sweden (Avicii Arena)
 DTSTART:20270211T160000Z
 DTEND:20270211T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:cb5a9cb3e1435120b575@globen-parkering
 DESCRIPTION:Beijer Hockey Games 2027: Czech Republic – Sweden\nArena: Av
  icii Arena\nStarttid: 19:00\nhttps://aviciiarena.se/en/events/sport/beijer
@@ -457,7 +444,7 @@ SUMMARY:🔴 Svårt att parkera – Beijer Hockey Games 2027: Finland –
  Czech Republic / Sweden – Switzerland (Avicii Arena)
 DTSTART:20270213T090000Z
 DTEND:20270213T190000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:5faa4a678420c9af2493@globen-parkering
 DESCRIPTION:Beijer Hockey Games 2027: Finland – Czech Republic / Sweden 
  – Switzerland\nArena: Avicii Arena\nStarttider: 12:00\, 16:00\nhttps://a
@@ -471,7 +458,7 @@ SUMMARY:🔴 Svårt att parkera – Beijer Hockey Games 2027: Switzerland
  – Czech Republic / Sweden – Finland (Avicii Arena)
 DTSTART:20270214T090000Z
 DTEND:20270214T190000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:df678b1fcc8927b2066f@globen-parkering
 DESCRIPTION:Beijer Hockey Games 2027: Switzerland – Czech Republic / Swe
  den – Finland\nArena: Avicii Arena\nStarttider: 12:00\, 16:00\nhttps://a
@@ -485,7 +472,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Frölunda
   HC (Hovet)
 DTSTART:20270216T160000Z
 DTEND:20270216T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:5959922a5c8d90765b60@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Frölunda HC\nArena: Hovet\nStartt
  id: 19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -497,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Rock Sensation (Annexet)
 DTSTART:20270216T170000Z
 DTEND:20270216T230000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e7725b2e662a38f52fff@globen-parkering
 DESCRIPTION:Rock Sensation\nArena: Annexet\nStarttid: 20:00\nhttps://annex
  et.se/en/events/music-show/rock-sensation/
@@ -510,7 +497,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Almtuna IS (Hovet
  )
 DTSTART:20270217T160000Z
 DTEND:20270217T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:c72ff42a13ebb84f0acd@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Almtuna IS\nArena: Hovet\nStarttid: 19:00
  \nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -523,7 +510,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Vimmerby HC (Hove
  t)
 DTSTART:20270219T160000Z
 DTEND:20270219T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:ebd4b3d570187c5d2b5a@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Vimmerby HC\nArena: Hovet\nStarttid: 19:00
  \nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -536,7 +523,7 @@ SUMMARY:🟡 Lite trångt att parkera – The Australian Pink Floyd Show (
  Annexet)
 DTSTART:20270219T163000Z
 DTEND:20270219T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:faf56d0df272a22ade26@globen-parkering
 DESCRIPTION:The Australian Pink Floyd Show\nArena: Annexet\nStarttid: 19:3
  0\nhttps://annexet.se/en/events/music-show/the-australian-pink-floyd-show/
@@ -549,7 +536,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Five Finger Death Punch (Avicii Arena)
 DTSTART:20270220T154500Z
 DTEND:20270220T214500Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:a79bc93d186983126972@globen-parkering
 DESCRIPTION:Five Finger Death Punch\nArena: Avicii Arena\nStarttid: 18:45
  \nhttps://aviciiarena.se/en/events/music-show/five-finger-death-punch/
@@ -562,7 +549,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – Nybro Vikings (Ho
  vet)
 DTSTART:20270224T160000Z
 DTEND:20270224T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:9851c2ae3f07b6aa998b@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – Nybro Vikings\nArena: Hovet\nStarttid: 19:
  00\nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -575,7 +562,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Rögle BK
   (Hovet)
 DTSTART:20270225T160000Z
 DTEND:20270225T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:1f89c263da30e8434a39@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Rögle BK\nArena: Hovet\nStarttid:
   19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -588,7 +575,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Färjesta
  d BK (Hovet)
 DTSTART:20270227T150000Z
 DTEND:20270227T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:104edaf1816ec7a137fe@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Färjestad BK\nArena: Hovet\nStart
  tid: 18:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -601,7 +588,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – BIK Karlskoga (Ho
  vet)
 DTSTART:20270228T133000Z
 DTEND:20270228T193000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:01c7c3f3e88f2b250bf2@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – BIK Karlskoga\nArena: Hovet\nStarttid: 16:
  30\nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -614,7 +601,7 @@ SUMMARY:🟡 Lite trångt att parkera – Ronnie Wood And His AMMO Band (A
  nnexet)
 DTSTART:20270303T163000Z
 DTEND:20270303T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:719c5d47dd9f73bdf7af@globen-parkering
 DESCRIPTION:Ronnie Wood And His AMMO Band\nArena: Annexet\nStarttid: 19:30
  \nhttps://annexet.se/en/events/music-show/ronnie-wood-and-his-ammo-band/
@@ -627,7 +614,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Skellefte
  å AIK (Hovet)
 DTSTART:20270304T160000Z
 DTEND:20270304T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:41fdd487fb09135c812c@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Skellefteå AIK\nArena: Hovet\nSta
  rttid: 19:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -639,7 +626,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – KALEO (Annexet)
 DTSTART:20270304T163000Z
 DTEND:20270304T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:d290d48c57610a24bad3@globen-parkering
 DESCRIPTION:KALEO\nArena: Annexet\nStarttid: 19:30\nhttps://annexet.se/en/
  events/music-show/kaleo/
@@ -651,7 +638,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Teddy Swims (Avicii Arena)
 DTSTART:20270304T163000Z
 DTEND:20270304T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:2202b085143187ee8d3a@globen-parkering
 DESCRIPTION:Teddy Swims\nArena: Avicii Arena\nStarttid: 19:30\nhttps://avi
  ciiarena.se/en/events/music-show/teddy-swims/
@@ -664,7 +651,7 @@ SUMMARY:🟠 Trångt att parkera – AIK Hockey: AIK – MoDo Hockey (Hove
  t)
 DTSTART:20270305T160000Z
 DTEND:20270305T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:6eb79812cea662c38bcf@globen-parkering
 DESCRIPTION:AIK Hockey: AIK – MoDo Hockey\nArena: Hovet\nStarttid: 19:00
  \nhttps://hovetarena.se/en/events/sport/aik-hockey/
@@ -676,7 +663,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Teddy Swims (Avicii Arena)
 DTSTART:20270305T163000Z
 DTEND:20270305T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:a99d3b8d046a3af7ef98@globen-parkering
 DESCRIPTION:Teddy Swims\nArena: Avicii Arena\nStarttid: 19:30\nhttps://avi
  ciiarena.se/en/events/music-show/teddy-swims/
@@ -689,7 +676,7 @@ SUMMARY:🔴 Svårt att parkera – Djurgården Hockey: DIF – IF Björkl
  öven (Avicii Arena)
 DTSTART:20270306T150000Z
 DTEND:20270306T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:6158165603200b97ad4f@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – IF Björklöven\nArena: Avicii Are
  na\nStarttid: 18:00\nhttps://hovetarena.se/en/events/sport/djurgarden-hock
@@ -702,7 +689,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – One Vision of Queen (Annexet)
 DTSTART:20270308T163000Z
 DTEND:20270308T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:2ff2c0221a97b0a2e693@globen-parkering
 DESCRIPTION:One Vision of Queen\nArena: Annexet\nStarttid: 19:30\nhttps://
  annexet.se/en/events/music-show/one-vision-of-queen/
@@ -715,7 +702,7 @@ SUMMARY:🟠 Trångt att parkera – Djurgården Hockey: DIF – Luleå Ho
  ckey (Hovet)
 DTSTART:20270313T121500Z
 DTEND:20270313T181500Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:4da462d1d671383faf2a@globen-parkering
 DESCRIPTION:Djurgården Hockey: DIF – Luleå Hockey\nArena: Hovet\nStart
  tid: 15:15\nhttps://hovetarena.se/en/events/sport/djurgarden-hockey/
@@ -727,7 +714,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Olivia Rodrigo (Avicii Arena)
 DTSTART:20270319T163000Z
 DTEND:20270319T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:370fd5140da1902ccca2@globen-parkering
 DESCRIPTION:Olivia Rodrigo\nArena: Avicii Arena\nStarttid: 19:30\nhttps://
  aviciiarena.se/en/events/music-show/olivia-rodrigo/
@@ -739,7 +726,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Olivia Rodrigo (Avicii Arena)
 DTSTART:20270320T163000Z
 DTEND:20270320T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:5576e99880acbd78a72b@globen-parkering
 DESCRIPTION:Olivia Rodrigo\nArena: Avicii Arena\nStarttid: 19:30\nhttps://
  aviciiarena.se/en/events/music-show/olivia-rodrigo/
@@ -751,7 +738,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Brandi Carlile (Annexet)
 DTSTART:20270324T163000Z
 DTEND:20270324T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e0487a53b8ad1065f459@globen-parkering
 DESCRIPTION:Brandi Carlile\nArena: Annexet\nStarttid: 19:30\nhttps://annex
  et.se/en/events/music-show/brandi-carlile-2/
@@ -763,7 +750,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – RUSH: Fifty Something (Avicii Arena)
 DTSTART:20270408T160000Z
 DTEND:20270408T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:263b83a057631a7a1a7f@globen-parkering
 DESCRIPTION:RUSH: Fifty Something\nArena: Avicii Arena\nStarttid: 20:00\nh
  ttps://aviciiarena.se/en/events/music-show/rush-fifty-something/
@@ -775,7 +762,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Nikos Vertis (Avicii Arena)
 DTSTART:20270409T163000Z
 DTEND:20270409T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:0d14ebe11924f1101e65@globen-parkering
 DESCRIPTION:Nikos Vertis\nArena: Avicii Arena\nStarttid: 20:30\nhttps://av
  iciiarena.se/en/events/music-show/nikos-vertis/
@@ -784,10 +771,22 @@ TRANSP:TRANSPARENT
 URL:https://aviciiarena.se/en/events/music-show/nikos-vertis/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🔴 Svårt att parkera – Grease (Avicii Arena)
+DTSTART:20270410T153000Z
+DTEND:20270410T213000Z
+DTSTAMP:20261203T035003Z
+UID:e8e1df2c62b59f1b18ed@globen-parkering
+DESCRIPTION:Grease\nArena: Avicii Arena\nStarttid: 19:30\nhttps://aviciiar
+ ena.se/en/events/music-show/grease/
+LOCATION:Avicii Arena
+TRANSP:TRANSPARENT
+URL:https://aviciiarena.se/en/events/music-show/grease/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – RY X (Annexet)
 DTSTART:20270417T153000Z
 DTEND:20270417T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:c93b6b95f6de6b4c4f2e@globen-parkering
 DESCRIPTION:RY X\nArena: Annexet\nStarttid: 19:30\nhttps://annexet.se/en/e
  vents/music-show/ry-x/
@@ -800,7 +799,7 @@ SUMMARY:🔴 Svårt att parkera – The World of Hans Zimmer (Avicii Arena
  )
 DTSTART:20270422T153000Z
 DTEND:20270422T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:69b77a706701c1b2aafc@globen-parkering
 DESCRIPTION:The World of Hans Zimmer\nArena: Avicii Arena\nStarttid: 19:30
  \nhttps://aviciiarena.se/en/events/music-show/the-world-of-hans-zimmer/
@@ -812,7 +811,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Simple Minds (Avicii Arena)
 DTSTART:20270425T153000Z
 DTEND:20270425T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:15819641afde0bd371a9@globen-parkering
 DESCRIPTION:Simple Minds\nArena: Avicii Arena\nStarttid: 19:30\nhttps://av
  iciiarena.se/en/events/music-show/simple-minds/
@@ -825,7 +824,7 @@ SUMMARY:🔴 Svårt att parkera – Clair Obscur: Expedition 33 (Avicii Ar
  ena)
 DTSTART:20270428T160000Z
 DTEND:20270428T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:5e50be2e4f5f1098cc3b@globen-parkering
 DESCRIPTION:Clair Obscur: Expedition 33\nArena: Avicii Arena\nStarttid: 20
  :00\nhttps://aviciiarena.se/en/events/music-show/clair-obscur-expedition-3
@@ -839,7 +838,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Chase Atlantic (Avicii Arena)
 DTSTART:20270429T153000Z
 DTEND:20270429T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:44465f3e44cf900ca6cd@globen-parkering
 DESCRIPTION:Chase Atlantic\nArena: Avicii Arena\nStarttid: 19:30\nhttps://
  aviciiarena.se/en/events/music-show/chase-atlantic/
@@ -851,7 +850,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – In Flames (Avicii Arena)
 DTSTART:20270501T140000Z
 DTEND:20270501T200000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:37a36598d60f8fc11a62@globen-parkering
 DESCRIPTION:In Flames\nArena: Avicii Arena\nStarttid: 18:00\nhttps://avici
  iarena.se/en/events/music-show/in-flames/
@@ -863,7 +862,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Bryan Adams (Avicii Arena)
 DTSTART:20270505T160000Z
 DTEND:20270505T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e8fb120ebbf11eb6df65@globen-parkering
 DESCRIPTION:Bryan Adams\nArena: Avicii Arena\nStarttid: 20:00\nhttps://avi
  ciiarena.se/en/events/music-show/bryan-adams/
@@ -876,7 +875,7 @@ SUMMARY:🔴 Svårt att parkera – The Swedish Floorball Championship Fin
  al 2027 (Avicii Arena)
 DTSTART:20270508T080000Z
 DTEND:20270508T171500Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:810ff1e7083d09b28cf9@globen-parkering
 DESCRIPTION:The Swedish Floorball Championship Final 2027\nArena: Avicii A
  rena\nStarttider: 12:00\, 15:15\nhttps://aviciiarena.se/en/events/sport/th
@@ -890,7 +889,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – SOMBR (Avicii Arena)
 DTSTART:20270509T153000Z
 DTEND:20270509T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:c71f3b0a544398a1151a@globen-parkering
 DESCRIPTION:SOMBR\nArena: Avicii Arena\nStarttid: 19:30\nhttps://aviciiare
  na.se/en/events/music-show/sombr/
@@ -902,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Gracie Abrams (Avicii Arena)
 DTSTART:20270518T160000Z
 DTEND:20270518T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:911e2c628adb0b5dfa5f@globen-parkering
 DESCRIPTION:Gracie Abrams\nArena: Avicii Arena\nStarttid: 20:00\nhttps://a
  viciiarena.se/en/events/music-show/gracie-abrams/
@@ -914,7 +913,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Gracie Abrams (Avicii Arena)
 DTSTART:20270519T160000Z
 DTEND:20270519T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:1e2c0286be6c07709051@globen-parkering
 DESCRIPTION:Gracie Abrams\nArena: Avicii Arena\nStarttid: 20:00\nhttps://a
  viciiarena.se/en/events/music-show/gracie-abrams/
@@ -926,7 +925,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Hilary Duff (Avicii Arena)
 DTSTART:20270522T153000Z
 DTEND:20270522T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:93e9c377890a7942e6a4@globen-parkering
 DESCRIPTION:Hilary Duff\nArena: Avicii Arena\nStarttid: 19:30\nhttps://avi
  ciiarena.se/en/events/music-show/hilary-duff/
@@ -938,7 +937,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Erasure (Avicii Arena)
 DTSTART:20270528T153000Z
 DTEND:20270528T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e5c762ecc4b1dd667a49@globen-parkering
 DESCRIPTION:Erasure\nArena: Avicii Arena\nStarttid: 19:30\nhttps://aviciia
  rena.se/en/events/music-show/erasure/
@@ -950,7 +949,7 @@ BEGIN:VEVENT
 SUMMARY:🟠 Trångt att parkera – Weezer (Hovet)
 DTSTART:20270530T143000Z
 DTEND:20270530T203000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:6ac51d85e76dbd1b355e@globen-parkering
 DESCRIPTION:Weezer\nArena: Hovet\nInsläpp: 18:30 (starttid ej publicerad)
  \nhttps://hovetarena.se/en/events/music-show/weezer/
@@ -962,7 +961,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Jorja Smith (Annexet)
 DTSTART:20270607T153000Z
 DTEND:20270607T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:ef3a5686a4d44d9dab92@globen-parkering
 DESCRIPTION:Jorja Smith\nArena: Annexet\nStarttid: 19:30\nhttps://annexet.
  se/en/events/music-show/jorja-smith/
@@ -975,7 +974,7 @@ SUMMARY:🔴 Svårt att parkera – Women’s Basketball European Champion
  ship (Avicii Arena)
 DTSTART:20270617T123000Z
 DTEND:20270617T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:8bbf140bd369de0c80b9@globen-parkering
 DESCRIPTION:Women’s Basketball European Championship\nArena: Avicii Aren
  a\nStarttider: 16:30\, 19:30\nhttps://aviciiarena.se/en/events/sport/women
@@ -990,7 +989,7 @@ SUMMARY:🔴 Svårt att parkera – Women’s Basketball European Champion
  ship (Avicii Arena)
 DTSTART:20270618T123000Z
 DTEND:20270618T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:7ee8926ce351bc9b9f80@globen-parkering
 DESCRIPTION:Women’s Basketball European Championship\nArena: Avicii Aren
  a\nStarttider: 16:30\, 19:30\nhttps://aviciiarena.se/en/events/sport/women
@@ -1005,7 +1004,7 @@ SUMMARY:🔴 Svårt att parkera – Women’s Basketball European Champion
  ship (Avicii Arena)
 DTSTART:20270620T123000Z
 DTEND:20270620T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:d68468762985a721290f@globen-parkering
 DESCRIPTION:Women’s Basketball European Championship\nArena: Avicii Aren
  a\nStarttider: 16:30\, 19:30\nhttps://aviciiarena.se/en/events/sport/women
@@ -1019,7 +1018,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270703T160000Z
 DTEND:20270703T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:81628d61d8f2e7c4fb85@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 20:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1031,7 +1030,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270704T110000Z
 DTEND:20270704T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e74d62558ea06b94aa49@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttider: 15:00\, 19:00
  \nhttps://aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1043,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270708T150000Z
 DTEND:20270708T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e14ed9ee6d3220d4f47b@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 19:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1055,7 +1054,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270709T160000Z
 DTEND:20270709T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:1d2782e7d5fe8fb6cafc@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 20:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1067,7 +1066,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270710T110000Z
 DTEND:20270710T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:efbe46b367fd9b39c798@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttider: 15:00\, 20:00
  \nhttps://aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1079,7 +1078,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270711T150000Z
 DTEND:20270711T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:12a3d14c7f15ac2d207c@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 19:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1091,7 +1090,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270715T150000Z
 DTEND:20270715T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:325ee87d227637860064@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 19:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1103,7 +1102,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270716T160000Z
 DTEND:20270716T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:bd2b8cebd53118d2cf96@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 20:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1115,7 +1114,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270717T160000Z
 DTEND:20270717T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:bf966ec9bd0653dd7414@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 20:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1127,7 +1126,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Killinggänget (Avicii Arena)
 DTSTART:20270724T160000Z
 DTEND:20270724T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:86ab587bf717e93a605f@globen-parkering
 DESCRIPTION:Killinggänget\nArena: Avicii Arena\nStarttid: 20:00\nhttps://
  aviciiarena.se/en/events/comedy-talks/killingganget/
@@ -1139,7 +1138,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Ricky Gervais (Avicii Arena)
 DTSTART:20270828T153000Z
 DTEND:20270828T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:34048da8a1eb6f190c81@globen-parkering
 DESCRIPTION:Ricky Gervais\nArena: Avicii Arena\nStarttid: 19:30\nhttps://a
  viciiarena.se/en/events/comedy-talks/ricky-gervais/
@@ -1151,7 +1150,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20270930T160000Z
 DTEND:20270930T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:39b4e25842e36128f04f@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttid: 20:00\nhttps://annexet
  .se/en/events/comedy-talks/leif-billy/
@@ -1163,7 +1162,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271001T130000Z
 DTEND:20271001T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:62aeaa78622b460c6667@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1175,7 +1174,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271002T130000Z
 DTEND:20271002T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:9f9df59037b2cacc2fb1@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1187,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Barbados (Annexet)
 DTSTART:20271009T150000Z
 DTEND:20271009T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:f0b6a41b056a63cf2f73@globen-parkering
 DESCRIPTION:Barbados\nArena: Annexet\nStarttid: 19:00\nhttps://annexet.se/
  en/events/music-show/barbados/
@@ -1199,7 +1198,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271014T160000Z
 DTEND:20271014T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:56b35e17b4c9385a30b8@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttid: 20:00\nhttps://annexet
  .se/en/events/comedy-talks/leif-billy/
@@ -1211,7 +1210,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271015T130000Z
 DTEND:20271015T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:15b12a6fdf93a6b521ba@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1223,7 +1222,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271016T130000Z
 DTEND:20271016T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:1d8a01ad72cd994e27d1@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1235,7 +1234,7 @@ BEGIN:VEVENT
 SUMMARY:🟠 Trångt att parkera – Within Temptation (Hovet)
 DTSTART:20271016T153000Z
 DTEND:20271016T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:3f4be03c09184c66b6a3@globen-parkering
 DESCRIPTION:Within Temptation\nArena: Hovet\nStarttid: 19:30\nhttps://hove
  tarena.se/en/events/music-show/within-temptation/
@@ -1247,7 +1246,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271021T160000Z
 DTEND:20271021T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e3621957459920fb550e@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttid: 20:00\nhttps://annexet
  .se/en/events/comedy-talks/leif-billy/
@@ -1259,7 +1258,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271022T130000Z
 DTEND:20271022T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:16d025479658c4591c5f@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1271,7 +1270,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Dream Theater (Avicii Arena)
 DTSTART:20271022T160000Z
 DTEND:20271022T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:ab2604b36f1c44b805b2@globen-parkering
 DESCRIPTION:Dream Theater\nArena: Avicii Arena\nStarttid: 20:00\nhttps://a
  viciiarena.se/en/events/music-show/dream-theater/
@@ -1283,7 +1282,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271023T130000Z
 DTEND:20271023T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:0c84f2ca05398f58e796@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1295,7 +1294,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271028T160000Z
 DTEND:20271028T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:5ffb0f9832c474df68c7@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttid: 20:00\nhttps://annexet
  .se/en/events/comedy-talks/leif-billy/
@@ -1307,7 +1306,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271029T130000Z
 DTEND:20271029T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:1453f1c1195020340090@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1319,7 +1318,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Leif & Billy (Annexet)
 DTSTART:20271030T130000Z
 DTEND:20271030T220000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:22664a7895eabae5900c@globen-parkering
 DESCRIPTION:Leif & Billy\nArena: Annexet\nStarttider: 17:00\, 20:00\nhttps
  ://annexet.se/en/events/comedy-talks/leif-billy/
@@ -1331,7 +1330,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Il Volo (Avicii Arena)
 DTSTART:20271107T163000Z
 DTEND:20271107T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:767e74a071587403e8cb@globen-parkering
 DESCRIPTION:Il Volo\nArena: Avicii Arena\nStarttid: 19:30\nhttps://aviciia
  rena.se/en/events/music-show/il-volo/
@@ -1343,7 +1342,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Critical Role Live 2027 (Avicii Arena)
 DTSTART:20271109T150000Z
 DTEND:20271109T210000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:0e273009300461d89998@globen-parkering
 DESCRIPTION:Critical Role Live 2027\nArena: Avicii Arena\nStarttid: 18:00
  \nhttps://aviciiarena.se/en/events/other/critical-role-live-2027/
@@ -1355,7 +1354,7 @@ BEGIN:VEVENT
 SUMMARY:🔴 Svårt att parkera – Scooter (Avicii Arena)
 DTSTART:20271113T163000Z
 DTEND:20271113T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:a28e39bedc52eb290732@globen-parkering
 DESCRIPTION:Scooter\nArena: Avicii Arena\nStarttid: 19:30\nhttps://aviciia
  rena.se/en/events/music-show/scooter/
@@ -1367,7 +1366,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Bruce Dickinson (Annexet)
 DTSTART:20271114T163000Z
 DTEND:20271114T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:bddfea48720f473c7fdf@globen-parkering
 DESCRIPTION:Bruce Dickinson\nArena: Annexet\nStarttid: 19:30\nhttps://anne
  xet.se/en/events/music-show/bruce-dickinson/
@@ -1379,7 +1378,7 @@ BEGIN:VEVENT
 SUMMARY:🟡 Lite trångt att parkera – Gregorian (Annexet)
 DTSTART:20271124T163000Z
 DTEND:20271124T223000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:e0efd189c2a992105a16@globen-parkering
 DESCRIPTION:Gregorian\nArena: Annexet\nStarttid: 19:30\nhttps://annexet.se
  /en/events/music-show/gregorian/
@@ -1391,7 +1390,7 @@ BEGIN:VEVENT
 SUMMARY:🟠 Trångt att parkera – POWERWOLF (Hovet)
 DTSTART:20271218T153000Z
 DTEND:20271218T213000Z
-DTSTAMP:20261201T223922Z
+DTSTAMP:20261203T035003Z
 UID:6506b3d07e70a81e7b75@globen-parkering
 DESCRIPTION:POWERWOLF\nArena: Hovet\nStarttid: 18:30\nhttps://hovetarena.s
  e/en/events/music-show/powerwolf/
